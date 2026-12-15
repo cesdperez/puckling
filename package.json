@@ -20,12 +20,12 @@
   },
   "dependencies": {
     "@geajs/core": "^1.5.1",
-    "@geastack/core": "^0.1.87",
+    "@geastack/core": "^0.1.97",
     "@geastack/targets": "^0.1.129"
   },
   "devDependencies": {
-    "@geastack/cli": "^0.1.146",
-    "@geastack/simulator": "^0.1.20",
+    "@geastack/cli": "^0.1.149",
+    "@geastack/simulator": "^0.1.25",
     "playwright": "1.65.1",
     "typescript": "^5.9.3",
     "vite": "8.3.8"
