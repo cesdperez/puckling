@@ -19,7 +19,7 @@
     "feed:report": "bun scripts/feeder/main.ts --report --days 7"
   },
   "dependencies": {
-    "@geajs/core": "^1.5.1",
+    "@geajs/core": "^1.5.4",
     "@geastack/core": "^0.1.98",
     "@geastack/targets": "^0.1.129"
   },
